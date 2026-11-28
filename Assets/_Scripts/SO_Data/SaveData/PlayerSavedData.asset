@@ -17,7 +17,7 @@ MonoBehaviour:
   Slot2Tower: {fileID: 11400000, guid: d1e60d469ac96cc43944ffd8ae3b8962, type: 2}
   Slot3Tower: {fileID: 11400000, guid: f339e9e3eeb78c0499b9e730d4612db1, type: 2}
   Slot4Tower: {fileID: 11400000, guid: eb8fbc934cfd1d343af3ac16e3d14bb9, type: 2}
-  Slot5Tower: {fileID: 11400000, guid: 52c2ae892280cec46962ca7cef6e3b30, type: 2}
+  Slot5Tower: {fileID: 11400000, guid: 7d8105406a891644a9641cee1f5fb772, type: 2}
   towersUnlocked:
     Keys: 000000000100000002000000030000000400000005000000060000000700000008000000
     Values: 010101000101010101
