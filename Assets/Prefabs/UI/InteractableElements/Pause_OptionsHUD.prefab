@@ -328,7 +328,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Resume
+  m_text: 'Back
 
 '
   m_isRightToLeft: 0
@@ -415,6 +415,7 @@ GameObject:
   - component: {fileID: 3746824935927183722}
   - component: {fileID: 7525691933027942888}
   - component: {fileID: 2660044925385940466}
+  - component: {fileID: 882823083495142855}
   m_Layer: 5
   m_Name: Pause_OptionsHUD
   m_TagString: Untagged
@@ -535,6 +536,20 @@ MonoBehaviour:
   - _audioType: 1
     _volume: 1
     _slider: {fileID: 8306359284642184582}
+--- !u!114 &882823083495142855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1912616617292870015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e36d5dd9c4ff94397e90b8564b353b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsSave
+  musicSlider: {fileID: 8306359284642184582}
+  soundSlider: {fileID: 4016950000722438403}
 --- !u!1 &2133001365087190104
 GameObject:
   m_ObjectHideFlags: 0
@@ -1228,9 +1243,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Pause
-
-'
+  m_text: Options
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b380ae17b8f8b9746b044ffa037b2062, type: 2}
   m_sharedMaterial: {fileID: -5736397080978841527, guid: b380ae17b8f8b9746b044ffa037b2062, type: 2}

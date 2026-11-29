@@ -6,11 +6,14 @@ public class DataSaveManager : MonoBehaviour
     public static DataSaveManager Instance;
 
     [SerializeField] private SO_PlayerSavedData savedData;
-
+    
+    //Version of the saved data file
+    private const int currentSaveVersion = 1;
     //Name of the settings file
-    private const string SETTINGS_FILE_NAME = "playerSaveData.json";
+    //private const string SETTINGS_FILE_NAME = "playerSaveData.json";
     //Full path to the settings file in persistent data path.
-    private string SettingsFilePath => Path.Combine(Application.persistentDataPath, SETTINGS_FILE_NAME);
+    private string SettingsFilePath => Path.Combine(Application.persistentDataPath, $"playerSaveData_V{currentSaveVersion}.json");
+
 
     private void Awake()
     {
