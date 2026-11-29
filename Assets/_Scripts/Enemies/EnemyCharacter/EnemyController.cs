@@ -66,7 +66,7 @@ public class EnemyController : MonoBehaviour
         if((GameManager.Instance != null && GameManager.Instance.IsGamePaused) || dead) return; //Don't update if the game is paused or the enemy is dead.
 
         //All timers are linked to the speed multipler of the game so they can finish faster when turbo mode is enabled.
-        attackTimer += Time.deltaTime * GameManager.Instance.GameSpeed;
+        if (TowerDetected) attackTimer += Time.deltaTime * GameManager.Instance.GameSpeed;
         towerDetectionTimer += Time.deltaTime * GameManager.Instance.GameSpeed;
         baseDetectionTimer += Time.deltaTime * GameManager.Instance.GameSpeed;
 
