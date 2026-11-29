@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MegeEnemyMeleeAttack
   m_EditorClassIdentifier: Assembly-CSharp::SO_Attack
   <ID>k__BackingField: MegaEnemyMeleeAttack
-  <Damage>k__BackingField: 50
+  <Damage>k__BackingField: 40
   <Pierce>k__BackingField: 0
   <CanHitSameEnemyMultipleTimes>k__BackingField: 0
   <DestroyOnLastHit>k__BackingField: 0

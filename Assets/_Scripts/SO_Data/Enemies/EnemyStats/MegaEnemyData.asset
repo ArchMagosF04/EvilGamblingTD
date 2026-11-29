@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SO_EnemyData
   <ID>k__BackingField: 3
   EnemyPrefab: {fileID: 8687792948524160071, guid: cde33a0a50ef2ea47b8fa5fa267fe2d8, type: 3}
-  <SpawnCost>k__BackingField: 5
+  <SpawnCost>k__BackingField: 7
   <MinWaveRequirement>k__BackingField: 20
   <BaseWeight>k__BackingField: 20
   <WaveWeightShift>k__BackingField: 15
@@ -26,18 +26,18 @@ MonoBehaviour:
   <BurstShiftPerWave>k__BackingField: 0.05
   <MinBurstClamp>k__BackingField: 1
   <MaxBurstClamp>k__BackingField: 8
-  <MoneyReward>k__BackingField: 100
-  <MoveSpeed>k__BackingField: 0.2
+  <MoneyReward>k__BackingField: 200
+  <MoveSpeed>k__BackingField: 0.3
   <MaxHealth>k__BackingField: 4000
   <BaseDamage>k__BackingField: 10
   <AttackPrefab>k__BackingField: {fileID: 4414208620171111754, guid: c877f7c4c0ec9794ba035eb4df28619e, type: 3}
-  <AttackSpeed>k__BackingField: 2
+  <AttackSpeed>k__BackingField: 1.5
   <OnlyAttackOnTowerDetected>k__BackingField: 1
   <DetectionMask>k__BackingField:
     serializedVersion: 2
     m_Bits: 64
-  <DetectionRadius>k__BackingField: 0.57
-  <DetectionRange>k__BackingField: 1.31
+  <DetectionRadius>k__BackingField: 0.27
+  <DetectionRange>k__BackingField: 0.66
   <DetectionTickTime>k__BackingField: 0.3
   <BaseDetectionMask>k__BackingField:
     serializedVersion: 2
