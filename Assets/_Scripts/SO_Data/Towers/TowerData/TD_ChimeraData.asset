@@ -16,6 +16,7 @@ MonoBehaviour:
   <Rarity>k__BackingField: 0
   <TowerName>k__BackingField: Chimera
   <InventoryImage>k__BackingField: {fileID: 4974986765394429864, guid: 5300c477d201e1a4fa7585cec77f588b, type: 3}
+  <GachaImage>k__BackingField: {fileID: 2800000, guid: 5300c477d201e1a4fa7585cec77f588b, type: 3}
   <TowerPrefab>k__BackingField: {fileID: 1147264340987522680, guid: 2805fcfc5e6b6a14cab146aced3d45b8, type: 3}
   <TowerCost>k__BackingField: 80
   <TowerButtonSprite>k__BackingField: {fileID: 8116378541282600223, guid: d860bc81406e4284ab8c8a7a7ade24d3, type: 3}

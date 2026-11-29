@@ -13,6 +13,8 @@ public class SO_TowerData : ScriptableObject
     [field: BoxGroup("Gacha Inventory Settings"), SerializeField] public string TowerName { get; private set; }
     [field: BoxGroup("Gacha Inventory Settings"), SerializeField] public Sprite InventoryImage { get; private set; }
 
+    [field: BoxGroup("Gacha Inventory Settings"), SerializeField] public Texture2D GachaImage { get; private set; }
+
     #endregion
 
     #region Buy Settings

@@ -16,6 +16,7 @@ MonoBehaviour:
   <Rarity>k__BackingField: 0
   <TowerName>k__BackingField: Demon
   <InventoryImage>k__BackingField: {fileID: 4432942327048586205, guid: 8618f22cee438344b9abedb4b2241b6b, type: 3}
+  <GachaImage>k__BackingField: {fileID: 2800000, guid: 8618f22cee438344b9abedb4b2241b6b, type: 3}
   <TowerPrefab>k__BackingField: {fileID: 7034009629477887436, guid: 70c60eef0724d614aab0efb832ece60d, type: 3}
   <TowerCost>k__BackingField: 40
   <TowerButtonSprite>k__BackingField: {fileID: 6105643103912034377, guid: a11f0de976a0b0740b263e9371381161, type: 3}

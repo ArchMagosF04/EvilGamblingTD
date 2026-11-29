@@ -2,16 +2,18 @@ using Alchemy.Inspector;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.VFX;
 
 public class GachaController : MonoBehaviour
 {
     [BoxGroup("Components"), SerializeField] private SO_PlayerSavedData savedData;
     [BoxGroup("Components"), SerializeField] private MainMenuGachaCoinText gachaCoinUI;
     [BoxGroup("Components"), SerializeField] private BuyChestButton[] chestButtons;
-    [BoxGroup("Components"), SerializeField] private Image unlockedTowerImage;
+    [BoxGroup("Components"), SerializeField] private VisualEffect unlockedTowerImageVFX;
 
     [SerializeField] private List<SO_TowerData> towersInTheGame = new List<SO_TowerData>();
 
+    private static readonly int SplashArtTextureID = Shader.PropertyToID("SplashArtTexture");
     private List<SO_TowerData> commonTowers = new List<SO_TowerData>();
     private List<SO_TowerData> rareTowers = new List<SO_TowerData>();
     private List<SO_TowerData> veryRareTowers = new List<SO_TowerData>();
@@ -45,7 +47,7 @@ public class GachaController : MonoBehaviour
 
     private void OnEnable()
     {
-        unlockedTowerImage.enabled = false;
+        unlockedTowerImageVFX.Stop();
     }
 
     public void RollRarity(ProbabilityTable table, int cost)
@@ -99,8 +101,9 @@ public class GachaController : MonoBehaviour
     {
         int random = Random.Range(0, rarityList.Count);
 
-        unlockedTowerImage.sprite = rarityList[random].InventoryImage;
-        unlockedTowerImage.enabled = true;
+        unlockedTowerImageVFX.SetTexture(SplashArtTextureID, rarityList[random].GachaImage);
+        unlockedTowerImageVFX.Reinit();
+        unlockedTowerImageVFX.Play();
 
         savedData.UnlockTower(rarityList[random].ID);
     }
