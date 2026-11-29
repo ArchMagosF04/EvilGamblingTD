@@ -1703,6 +1703,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6823287374203899083, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6823287374203899083, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -6206175852277477215, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -1754,8 +1762,38 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1280697802}
   m_SourcePrefab: {fileID: 4843985084834002234, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
+--- !u!1 &1280697801 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8653719598885068355, guid: 3748dc4a5c68daa4c92469bf54248878, type: 3}
+  m_PrefabInstance: {fileID: 1280697800}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1280697802
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280697801}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3524837768616d14db37e334d1c7ff76, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1338492937
 GameObject:
   m_ObjectHideFlags: 0

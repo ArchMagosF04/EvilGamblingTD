@@ -5956,66 +5956,6 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: Leg
-    spriteName: 
-    isGroup: 1
-    parentIndex: 1
-    spriteID: 4f1ebeef4cc8d9f429b76f90e508bf01
-    layerID: 27
-    mosaicPosition: {x: 0, y: 0}
-    flatten: 0
-    isImported: 0
-    isVisible: 1
-  - name: Leg
-    spriteName: Leg
-    isGroup: 0
-    parentIndex: 6
-    spriteID: f02f5971a2bdce345a41fd1f6e811454
-    layerID: 26
-    mosaicPosition: {x: 607, y: 2287}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: Thigh
-    spriteName: 
-    isGroup: 1
-    parentIndex: 1
-    spriteID: 1684924442b0c6e49a90a6655f9954cb
-    layerID: 21
-    mosaicPosition: {x: 0, y: 0}
-    flatten: 0
-    isImported: 0
-    isVisible: 1
-  - name: Thigh
-    spriteName: Thigh
-    isGroup: 0
-    parentIndex: 8
-    spriteID: 543518ffc1c83a74fb22b268b9216d65
-    layerID: 20
-    mosaicPosition: {x: 1356, y: 887}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: Shield
-    spriteName: 
-    isGroup: 1
-    parentIndex: 1
-    spriteID: c63f4cfac6125424e8e3fecbb66862ba
-    layerID: 45
-    mosaicPosition: {x: 0, y: 0}
-    flatten: 0
-    isImported: 0
-    isVisible: 1
-  - name: Shield
-    spriteName: Shield
-    isGroup: 0
-    parentIndex: 10
-    spriteID: 7e422a4562a830b4ebe601f4e5673bec
-    layerID: 44
-    mosaicPosition: {x: 4, y: 4}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
   - name: Shoulder
     spriteName: 
     isGroup: 1
@@ -6029,7 +5969,7 @@ ScriptedImporter:
   - name: Shoulder
     spriteName: Shoulder
     isGroup: 0
-    parentIndex: 12
+    parentIndex: 6
     spriteID: bf62118d670904b4bacc5a738d69105a
     layerID: 35
     mosaicPosition: {x: 1018, y: 3245}
@@ -6049,10 +5989,70 @@ ScriptedImporter:
   - name: Arm
     spriteName: Arm
     isGroup: 0
-    parentIndex: 14
+    parentIndex: 8
     spriteID: 63ebd8eb6bdcc244db97a8efb9eb036f
     layerID: 32
     mosaicPosition: {x: 258, y: 3543}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Leg
+    spriteName: 
+    isGroup: 1
+    parentIndex: 1
+    spriteID: 4f1ebeef4cc8d9f429b76f90e508bf01
+    layerID: 27
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Leg
+    spriteName: Leg
+    isGroup: 0
+    parentIndex: 10
+    spriteID: f02f5971a2bdce345a41fd1f6e811454
+    layerID: 26
+    mosaicPosition: {x: 607, y: 2287}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Thigh
+    spriteName: 
+    isGroup: 1
+    parentIndex: 1
+    spriteID: 1684924442b0c6e49a90a6655f9954cb
+    layerID: 21
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Thigh
+    spriteName: Thigh
+    isGroup: 0
+    parentIndex: 12
+    spriteID: 543518ffc1c83a74fb22b268b9216d65
+    layerID: 20
+    mosaicPosition: {x: 1356, y: 887}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Shield
+    spriteName: 
+    isGroup: 1
+    parentIndex: 1
+    spriteID: c63f4cfac6125424e8e3fecbb66862ba
+    layerID: 45
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Shield
+    spriteName: Shield
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 7e422a4562a830b4ebe601f4e5673bec
+    layerID: 44
+    mosaicPosition: {x: 4, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
