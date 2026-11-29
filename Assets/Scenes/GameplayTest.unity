@@ -1601,7 +1601,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ba2f98feb46df864e86a9c6e19f8d582, type: 2}
   - {fileID: 11400000, guid: b62fce421a8d3f24ab5527b056cf13d3, type: 2}
   - {fileID: 11400000, guid: 42d9bb967c0d18e47957cdd1b6a360de, type: 2}
-  wavesBlueprint: {fileID: 0}
+  - {fileID: 11400000, guid: 9a9641f2d25ca4b419840c8aa39c12fc, type: 2}
+  wavesBlueprint: {fileID: 11400000, guid: 8225bb91d30cd3349b7fd0f98ff58f8d, type: 2}
   spawnPoint: {fileID: 249881657}
   offsetRange: {x: 1.85, y: 4.1}
   baseBudget: 10
@@ -2490,7 +2491,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0

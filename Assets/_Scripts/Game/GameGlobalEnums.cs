@@ -22,5 +22,6 @@ public enum EnemyIndex
 {
     Knight1,
     Knight2,
-    Knight3
+    Knight3,
+    MegaKnight
 }
