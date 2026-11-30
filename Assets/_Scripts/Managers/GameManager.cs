@@ -36,6 +36,8 @@ public class GameManager : MonoBehaviour
 
     public void ToggleGamePause(bool value)
     {
+        if (IsGamePaused == value) return;
+
         IsGamePaused = value;
 
         PauseStateChangeEvent?.InvokeEvent(value);

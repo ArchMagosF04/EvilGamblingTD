@@ -165,5 +165,5 @@ MonoBehaviour:
   <Common_TextGradient>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
   <Rare_TextGradient>k__BackingField: {r: 0, g: 1, b: 0.3647059, a: 1}
   <VeryRare_TextGradient>k__BackingField: {r: 0, g: 0.78823537, b: 1, a: 1}
-  <Epic_TextGradient>k__BackingField: {r: 0.5882353, g: 0.019607844, b: 1, a: 1}
+  <Epic_TextGradient>k__BackingField: {r: 0.652039, g: 0.28920433, b: 0.9150943, a: 1}
   <Legendary_TextGradient>k__BackingField: {r: 1, g: 0.5647059, b: 0, a: 1}

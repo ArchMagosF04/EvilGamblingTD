@@ -16,6 +16,7 @@ public class TowerButtonsInitializer : MonoBehaviour
         InitializeTowerButtons();
     }
 
+    [Button]
     public void InitializeTowerButtons()
     {
         button1.InitializeTowerSlot(selectedTowersArray.Slot1Tower);
