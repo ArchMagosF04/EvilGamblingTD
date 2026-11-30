@@ -11,9 +11,29 @@ public class GachaController : MonoBehaviour
     [BoxGroup("Components"), SerializeField] private BuyChestButton[] chestButtons;
     [BoxGroup("Components"), SerializeField] private VisualEffect unlockedTowerImageVFX;
 
+    [BoxGroup("SettingsVFX"), SerializeField] private int Common_ParticleCount;
+    [BoxGroup("SettingsVFX"), SerializeField] private Gradient Common_Gradient;
+    [BoxGroup("SettingsVFX"), SerializeField] private int Rare_ParticleCount;
+    [BoxGroup("SettingsVFX"), SerializeField] private Gradient Rare_Gradient;
+    [BoxGroup("SettingsVFX"), SerializeField] private int VeryRare_ParticleCount;
+    [BoxGroup("SettingsVFX"), SerializeField] private Gradient VeryRare_Gradient;
+    [BoxGroup("SettingsVFX"), SerializeField] private int Epic_ParticleCount;
+    [BoxGroup("SettingsVFX"), SerializeField] private Gradient Epic_Gradient;
+    [BoxGroup("SettingsVFX"), SerializeField] private int Legendary_ParticleCount;
+    [BoxGroup("SettingsVFX"), SerializeField] private Gradient Legendary_Gradient;
+
     [SerializeField] private List<SO_TowerData> towersInTheGame = new List<SO_TowerData>();
 
+    //[BoxGroup("Components"), SerializeField] private int ParticleCunt;
+
+    //VFX materialPropertyID
     private static readonly int SplashArtTextureID = Shader.PropertyToID("SplashArtTexture");
+    private static readonly int ParticleColorID = Shader.PropertyToID("ParticleColor");
+    private static readonly int ParticleCountID = Shader.PropertyToID("ParticleCount");
+
+    private int ParticleCountVFX;
+    private Gradient GradientVFX;
+
     private List<SO_TowerData> commonTowers = new List<SO_TowerData>();
     private List<SO_TowerData> rareTowers = new List<SO_TowerData>();
     private List<SO_TowerData> veryRareTowers = new List<SO_TowerData>();
@@ -66,6 +86,8 @@ public class GachaController : MonoBehaviour
 
         if (randomValue < table.commonWeight)
         {
+            ParticleCountVFX = Common_ParticleCount;
+            GradientVFX = Common_Gradient;
             RollTower(commonTowers);
             return;
         }
@@ -74,6 +96,8 @@ public class GachaController : MonoBehaviour
 
         if (randomValue < table.rareWeight)
         {
+            ParticleCountVFX = Rare_ParticleCount;
+            GradientVFX = Rare_Gradient;
             RollTower(rareTowers);
             return;
         }
@@ -82,6 +106,8 @@ public class GachaController : MonoBehaviour
 
         if (randomValue < table.veryRareWeight)
         {
+            ParticleCountVFX = VeryRare_ParticleCount;
+            GradientVFX = VeryRare_Gradient;
             RollTower(veryRareTowers);
             return;
         }
@@ -90,10 +116,14 @@ public class GachaController : MonoBehaviour
 
         if (randomValue < table.epicWeight)
         {
+            ParticleCountVFX = Epic_ParticleCount;
+            GradientVFX = Epic_Gradient;
             RollTower(epicTowers);
             return;
         }
 
+        ParticleCountVFX = Legendary_ParticleCount;
+        GradientVFX = Legendary_Gradient;
         RollTower(legendaryTowers);
     }
 
@@ -101,7 +131,10 @@ public class GachaController : MonoBehaviour
     {
         int random = Random.Range(0, rarityList.Count);
 
+        unlockedTowerImageVFX.SetInt(ParticleCountID, ParticleCountVFX);
+        unlockedTowerImageVFX.SetGradient(ParticleColorID, GradientVFX);
         unlockedTowerImageVFX.SetTexture(SplashArtTextureID, rarityList[random].GachaImage);
+
         unlockedTowerImageVFX.Reinit();
         unlockedTowerImageVFX.Play();
 
