@@ -9809,7 +9809,7 @@ MonoBehaviour:
     m_ColorSpace: -1
     m_NumColorKeys: 2
     m_NumAlphaKeys: 3
-  Epic_ParticleCount: 35
+  Epic_ParticleCount: 45
   Epic_Gradient:
     serializedVersion: 2
     key0: {r: 1.445418, g: 0, b: 9.119263, a: 1}
