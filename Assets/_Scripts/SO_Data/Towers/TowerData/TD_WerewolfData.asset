@@ -18,7 +18,7 @@ MonoBehaviour:
   <InventoryImage>k__BackingField: {fileID: -4586151617940930641, guid: 6182b28912c60fa46a3351265f13c865, type: 3}
   <GachaImage>k__BackingField: {fileID: 2800000, guid: 6182b28912c60fa46a3351265f13c865, type: 3}
   <TowerPrefab>k__BackingField: {fileID: 5255886123737869356, guid: c4c5a716300027248a74632e1995d376, type: 3}
-  <TowerCost>k__BackingField: 300
+  <TowerCost>k__BackingField: 200
   <TowerButtonSprite>k__BackingField: {fileID: 2223829051032204310, guid: 44b0195066ec3a549abfeb8471abdc30, type: 3}
   <AttackPrefab>k__BackingField: {fileID: 3238343644718015279, guid: 55f3ff6ee482a714cb0d599b84db07b4, type: 3}
   <AttackSpeed>k__BackingField: 2.2

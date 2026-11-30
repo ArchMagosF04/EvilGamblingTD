@@ -64,7 +64,7 @@ public class PlayerManager : MonoBehaviour
     [Button]
     public void GainMoney(float amount)
     {
-        Money += amount;
+        Money += Mathf.Floor(amount);
 
         moneyValueText?.InvokeEvent("Money: " + Money.ToString());
     }

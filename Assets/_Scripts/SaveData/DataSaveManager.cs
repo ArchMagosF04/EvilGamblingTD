@@ -8,7 +8,7 @@ public class DataSaveManager : MonoBehaviour
     [SerializeField] private SO_PlayerSavedData savedData;
     
     //Version of the saved data file
-    private const int currentSaveVersion = 2;
+    private const int currentSaveVersion = 3;
     //Name of the settings file
     //private const string SETTINGS_FILE_NAME = "playerSaveData.json";
     //Full path to the settings file in persistent data path.

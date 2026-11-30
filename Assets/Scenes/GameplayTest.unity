@@ -1613,7 +1613,7 @@ MonoBehaviour:
   minSpawnInterval: 0.2
   intervalDecayRate: 0.95
   BaseReward: 50
-  AddedRewardPerWave: 1
+  AddedRewardPerWave: 2.2
   waveNumberTextEvent: {fileID: 11400000, guid: 7d00dd5df038ae444b1e8f49a6ad6411, type: 2}
   waveCompletedEvent: {fileID: 11400000, guid: bd8ee47f7930a1c4f834d5a80e2e32ce, type: 2}
   waveCompletedSound:

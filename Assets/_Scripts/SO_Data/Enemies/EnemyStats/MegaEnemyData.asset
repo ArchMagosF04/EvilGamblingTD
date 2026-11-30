@@ -31,7 +31,7 @@ MonoBehaviour:
   <MaxHealth>k__BackingField: 4000
   <BaseDamage>k__BackingField: 10
   <AttackPrefab>k__BackingField: {fileID: 4414208620171111754, guid: c877f7c4c0ec9794ba035eb4df28619e, type: 3}
-  <AttackSpeed>k__BackingField: 1.5
+  <AttackSpeed>k__BackingField: 2.2
   <OnlyAttackOnTowerDetected>k__BackingField: 1
   <DetectionMask>k__BackingField:
     serializedVersion: 2

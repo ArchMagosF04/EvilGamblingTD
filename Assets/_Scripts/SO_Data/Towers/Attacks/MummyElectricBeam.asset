@@ -26,7 +26,7 @@ MonoBehaviour:
     m_Bits: 256
   <OriginOffset>k__BackingField: {x: 0, y: 0, z: 0}
   <Range>k__BackingField: 0
-  <Radius>k__BackingField: 0.2
+  <Radius>k__BackingField: 0.25
   <HitParticle>k__BackingField: {fileID: 4108722051297211494, guid: 055c2d1007b81cf43a3827976a27abba, type: 3}
   <DoEffectOnDeath>k__BackingField: 0
   <ImpactSound>k__BackingField:

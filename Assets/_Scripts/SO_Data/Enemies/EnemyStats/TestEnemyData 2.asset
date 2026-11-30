@@ -26,7 +26,7 @@ MonoBehaviour:
   <BurstShiftPerWave>k__BackingField: 0.1
   <MinBurstClamp>k__BackingField: 1
   <MaxBurstClamp>k__BackingField: 15
-  <MoneyReward>k__BackingField: 2
+  <MoneyReward>k__BackingField: 15
   <MoveSpeed>k__BackingField: 1.3
   <MaxHealth>k__BackingField: 120
   <BaseDamage>k__BackingField: 1
@@ -39,6 +39,7 @@ MonoBehaviour:
   <DetectionRadius>k__BackingField: 0.35
   <DetectionRange>k__BackingField: 0.85
   <DetectionTickTime>k__BackingField: 0.3
+  <DetectionOffset>k__BackingField: {x: 0, y: 0, z: 0}
   <BaseDetectionMask>k__BackingField:
     serializedVersion: 2
     m_Bits: 8
