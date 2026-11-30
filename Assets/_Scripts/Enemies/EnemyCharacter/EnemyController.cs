@@ -92,7 +92,7 @@ public class EnemyController : MonoBehaviour
             //Reset timer.
             towerDetectionTimer = 0;
 
-            if (Physics.SphereCast(transform.position, EnemyData.DetectionRadius, Vector3.right, out RaycastHit hitInfo, EnemyData.DetectionRange, EnemyData.DetectionMask))
+            if (Physics.SphereCast(transform.position + EnemyData.DetectionOffset, EnemyData.DetectionRadius, Vector3.right, out RaycastHit hitInfo, EnemyData.DetectionRange, EnemyData.DetectionMask))
             {
                 if (!TowerDetected)
                 {

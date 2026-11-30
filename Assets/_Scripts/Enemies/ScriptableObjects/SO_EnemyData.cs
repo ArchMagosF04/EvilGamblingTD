@@ -50,6 +50,7 @@ public class SO_EnemyData : ScriptableObject
     [field: TabGroup("Detection Range", "Tower Detection"), SerializeField] public float DetectionRadius { get; private set; } = 1f;
     [field: TabGroup("Detection Range", "Tower Detection"), SerializeField] public float DetectionRange { get; private set; } = 0.5f;
     [field: TabGroup("Detection Range", "Tower Detection"), SerializeField] public float DetectionTickTime { get; private set; } = 0.5f;
+    [field: TabGroup("Detection Range", "Tower Detection"), SerializeField] public Vector3 DetectionOffset { get; private set; }
     [field: TabGroup("Detection Range", "Base Detection"), SerializeField] public LayerMask BaseDetectionMask { get; private set; }
     [field: TabGroup("Detection Range", "Base Detection"), SerializeField] public float BaseDetectionRange { get; private set; } = 0.5f;
     [field: TabGroup("Detection Range", "Base Detection"), SerializeField] public float BaseDetectionTickTime { get; private set; } = 0.5f;
