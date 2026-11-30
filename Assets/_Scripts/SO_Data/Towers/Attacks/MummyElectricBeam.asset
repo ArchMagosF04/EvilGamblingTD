@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 676390f0f0f18b345aa78e58fe117dba, type: 3}
   m_Name: MummyElectricBeam
   m_EditorClassIdentifier: Assembly-CSharp::SO_Attack
-  <ID>k__BackingField: FairyLightBeam
+  <ID>k__BackingField: MummyLightBeam
   <Damage>k__BackingField: 10
   <Pierce>k__BackingField: 9999
   <CanHitSameEnemyMultipleTimes>k__BackingField: 0
