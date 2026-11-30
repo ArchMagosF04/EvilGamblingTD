@@ -60,6 +60,6 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         BroAudio.Stop(levelMusic);
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(1);
     }
 }
