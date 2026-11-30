@@ -67,7 +67,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Blend: 3.97
+    - _Blend: 7.02
     - _EnableExternalAlpha: 0
     - _Offset: 7.18
     - _QueueControl: 0
