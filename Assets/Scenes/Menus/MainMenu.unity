@@ -2118,6 +2118,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 7d8105406a891644a9641cee1f5fb772, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 587697031}
   nameText: {fileID: 1576467610}
@@ -2962,6 +2963,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 3a5457dc09a260c4a9c6a6d1b350ab7f, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1432601869}
   nameText: {fileID: 1050955056}
@@ -3169,6 +3171,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 1
   button: {fileID: 1662430136}
   nameText: {fileID: 13087166}
@@ -3663,6 +3666,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 89164877}
   nameText: {fileID: 1132958946}
@@ -4135,6 +4139,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: f339e9e3eeb78c0499b9e730d4612db1, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1778293407}
   nameText: {fileID: 147631179}
@@ -5692,6 +5697,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 2054777745}
   nameText: {fileID: 739694797}
@@ -6320,6 +6326,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 611581456}
   nameText: {fileID: 367516208}
@@ -6376,6 +6383,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1745344475}
   nameText: {fileID: 1765026914}
@@ -8147,6 +8155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 52c2ae892280cec46962ca7cef6e3b30, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1017473228}
   nameText: {fileID: 2007343274}
@@ -8186,7 +8195,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
   m_AnchorMin: {x: 0, y: 0.69100004}
   m_AnchorMax: {x: 0.33458334, y: 1}
-  m_AnchoredPosition: {x: -50, y: 108.00003}
+  m_AnchoredPosition: {x: -50, y: 108}
   m_SizeDelta: {x: 597.9, y: 367.52002}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1032742459
@@ -11240,6 +11249,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 8dbd802a473db1c48934b42ebc0e23d8, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 435303859}
   nameText: {fileID: 104258899}
@@ -11675,7 +11685,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 861957137}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.47225773
+  m_Size: 0.4722578
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -12082,6 +12092,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: eb8fbc934cfd1d343af3ac16e3d14bb9, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1882340411}
   nameText: {fileID: 2028323115}
@@ -12883,6 +12894,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 23f5ddd93ca7e5840a0226e3458b7829, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 967228313}
   nameText: {fileID: 785544641}
@@ -13284,7 +13296,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -163.00003, y: 0}
+  m_AnchoredPosition: {x: -163.00006, y: 0}
   m_SizeDelta: {x: -385.84, y: -39.97}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1648888078
@@ -13547,6 +13559,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 0}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 412860748}
   nameText: {fileID: 1958020532}
@@ -14813,6 +14826,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: 4b0e3db2ff2613f41b51ceea1f763f7c, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1526871743}
   nameText: {fileID: 199753371}
@@ -15882,6 +15896,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerInventoryEntry
   savedData: {fileID: 11400000, guid: 2ec54145f4993084fb49cf8606182b6a, type: 2}
   towerData: {fileID: 11400000, guid: d1e60d469ac96cc43944ffd8ae3b8962, type: 2}
+  colors: {fileID: 11400000, guid: 22e074f5c8c410c448237ec022489473, type: 2}
   leaveEmpty: 0
   button: {fileID: 1580639044}
   nameText: {fileID: 1695461989}
@@ -16182,7 +16197,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.018604167, y: 0.026814815}
   m_AnchorMax: {x: 0.282, y: 0.18314815}
-  m_AnchoredPosition: {x: -7.9995117, y: -7.460785}
+  m_AnchoredPosition: {x: -7.9995117, y: -7.4607544}
   m_SizeDelta: {x: 11, y: 10.150024}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2063515115
