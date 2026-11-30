@@ -220,15 +220,17 @@ public class EnemyController : MonoBehaviour
 
         Gizmos.color = Color.cyan;
 
-        Gizmos.DrawWireSphere(transform.position, EnemyData.DetectionRadius);
+        Vector3 offsetPosition = transform.position + EnemyData.DetectionOffset;
 
-        Vector3 endPosition = transform.position + (transform.right * EnemyData.DetectionRange);
+        Gizmos.DrawWireSphere(offsetPosition, EnemyData.DetectionRadius);
+
+        Vector3 endPosition = offsetPosition + (transform.right * EnemyData.DetectionRange);
         Gizmos.DrawWireSphere(endPosition, EnemyData.DetectionRadius);
 
-        Gizmos.DrawLine(transform.position + transform.forward * EnemyData.DetectionRadius, endPosition + transform.forward * EnemyData.DetectionRadius);
-        Gizmos.DrawLine(transform.position - transform.forward * EnemyData.DetectionRadius, endPosition - transform.forward * EnemyData.DetectionRadius);
-        Gizmos.DrawLine(transform.position + transform.up * EnemyData.DetectionRadius, endPosition + transform.up * EnemyData.DetectionRadius);
-        Gizmos.DrawLine(transform.position - transform.up * EnemyData.DetectionRadius, endPosition - transform.up * EnemyData.DetectionRadius);
+        Gizmos.DrawLine(offsetPosition + transform.forward * EnemyData.DetectionRadius, endPosition + transform.forward * EnemyData.DetectionRadius);
+        Gizmos.DrawLine(offsetPosition - transform.forward * EnemyData.DetectionRadius, endPosition - transform.forward * EnemyData.DetectionRadius);
+        Gizmos.DrawLine(offsetPosition + transform.up * EnemyData.DetectionRadius, endPosition + transform.up * EnemyData.DetectionRadius);
+        Gizmos.DrawLine(offsetPosition - transform.up * EnemyData.DetectionRadius, endPosition - transform.up * EnemyData.DetectionRadius);
 
         Gizmos.color = Color.red;
 
