@@ -78,7 +78,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1764843341
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
@@ -218,5 +218,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5590ed1d024d14a4891259580594aac8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackObject
-  <AttackData>k__BackingField: {fileID: 11400000, guid: 83b2215131923a9469472c4e0e14ec51, type: 2}
+  <AttackData>k__BackingField: {fileID: 11400000, guid: a37a0f7c57b0dd140b09b1f0a4305060, type: 2}
   <trailRenderer>k__BackingField: {fileID: 0}
