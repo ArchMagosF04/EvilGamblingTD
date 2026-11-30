@@ -36,15 +36,16 @@ MonoBehaviour:
   <DetectionMask>k__BackingField:
     serializedVersion: 2
     m_Bits: 64
-  <DetectionRadius>k__BackingField: 0.27
-  <DetectionRange>k__BackingField: 0.68
+  <DetectionRadius>k__BackingField: 0.77
+  <DetectionRange>k__BackingField: 1.6
   <DetectionTickTime>k__BackingField: 0.3
+  <DetectionOffset>k__BackingField: {x: 0, y: 0.36, z: 0}
   <BaseDetectionMask>k__BackingField:
     serializedVersion: 2
     m_Bits: 8
-  <BaseDetectionRange>k__BackingField: 1
+  <BaseDetectionRange>k__BackingField: 1.6
   <BaseDetectionTickTime>k__BackingField: 0.3
-  <BaseDetectionOffset>k__BackingField: {x: -0.75, y: 0, z: 0}
+  <BaseDetectionOffset>k__BackingField: {x: -1, y: 0, z: 0}
   <AttackSound>k__BackingField:
     _entity: {fileID: 11400000, guid: 5ac281d87696bfe49a5c9164de4b7d60, type: 2}
     ID: 0
