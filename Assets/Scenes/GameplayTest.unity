@@ -1965,6 +1965,7 @@ GameObject:
   - component: {fileID: 603397949}
   - component: {fileID: 603397952}
   - component: {fileID: 603397953}
+  - component: {fileID: 603397954}
   m_Layer: 5
   m_Name: WaveButton
   m_TagString: Untagged
@@ -2135,6 +2136,34 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameWaveSpeedButton
   SpeedUpImg: {fileID: 1726944383}
+--- !u!114 &603397954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603397947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ed99417ffba1e498815acee2e682c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IntEventListener
+  eventToListen: {fileID: 11400000, guid: bd8ee47f7930a1c4f834d5a80e2e32ce, type: 2}
+  onEventRaised:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 603397953}
+        m_TargetAssemblyTypeName: GameWaveSpeedButton, Assembly-CSharp
+        m_MethodName: WaveCompleted
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &612588074
 GameObject:
   m_ObjectHideFlags: 0

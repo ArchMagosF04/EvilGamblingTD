@@ -31,4 +31,13 @@ public class GameWaveSpeedButton : MonoBehaviour
             } 
         }
     }
+
+    public void WaveCompleted()
+    {
+        if (GameManager.Instance.GameSpeed == 2)
+        {
+            GameManager.Instance.SetGameToNormalSpeed();
+            SpeedUpImg?.SetActive(false);
+        }
+    }
 }
